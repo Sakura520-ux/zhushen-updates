@@ -1,9 +1,9 @@
 {
-  "version": "2.9.0",
-  "bundleUrl": "./bundle-2.9.0.zip",
-  "sha256": "bdf04aaf36a94c96cfd329d38a98e5b9af3ff45066241b9dcb0c9782f5f70df9",
-  "notes": "诸神矩阵 v2.9.0：修复全部 9 项双端 Bug（手机直连电脑画布模型、Android 混合内容拦截、老数据白屏防御、APK 瘦身与版本号同步）、无限画布联动圣诞节风格、手机扫码直连与已登录账号自动置顶排序",
-  "publishedAt": "2026-12-29T13:40:28.194Z",
+  "version": "2.9.1",
+  "bundleUrl": "./bundle-2.9.1.zip",
+  "sha256": "eb8e45635689f9fa1ded0851c064e71a73d9b0f1143b7cca219a32ce6de58638",
+  "notes": "诸神矩阵 v2.9.1：重构手机端原生 3-Tab 布局（AI平台 / 无限画布 / 素材库 + 顶部 6 大平台官方图标快捷切换 + 账号一步直达官网），升级双端 4 镜像并发竞速秒收热更新与切回前台秒检机制",
+  "publishedAt": "2026-12-29T13:54:37.638Z",
   "minShellVersion": "1.0.0",
   "forceUpdate": true
 }
