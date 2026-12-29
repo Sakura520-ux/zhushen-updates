@@ -1,9 +1,9 @@
 {
-  "version": "2.9.1",
-  "bundleUrl": "./bundle-2.9.1.zip",
-  "sha256": "eb8e45635689f9fa1ded0851c064e71a73d9b0f1143b7cca219a32ce6de58638",
-  "notes": "诸神矩阵 v2.9.1：重构手机端原生 3-Tab 布局（AI平台 / 无限画布 / 素材库 + 顶部 6 大平台官方图标快捷切换 + 账号一步直达官网），升级双端 4 镜像并发竞速秒收热更新与切回前台秒检机制",
-  "publishedAt": "2026-12-29T13:54:37.638Z",
+  "version": "2.9.2",
+  "bundleUrl": "./bundle-2.9.2.zip",
+  "sha256": "fc1ef1f84acc227b6a4957d9c9365d52d0d7f676cf9910e76380aeae15304ebf",
+  "notes": "诸神矩阵 v2.9.2：全量修复双端 22 项登录/热更/同步/布局 Bug（手机热更防 10 秒回滚、修复手机导航文字隐形、3×2 零滑动极简手机布局、修复 Google/GitHub/Grok 登录隔离、跨端同步防旧数据覆盖与 CSV 中文乱码）",
+  "publishedAt": "2026-12-29T14:28:19.347Z",
   "minShellVersion": "1.0.0",
   "forceUpdate": true
 }
