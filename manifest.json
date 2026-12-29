@@ -1,8 +1,9 @@
 {
-  "version": "2.8.0",
-  "bundleUrl": "./bundle-2.8.0.zip",
-  "sha256": "ae606efddded3844c36651984d8307710d59cf6c414f761e5b49a632d81fed43",
-  "notes": "诸神矩阵 v2.8.0：全新诸神矩阵圣诞主题图标与品牌升级、接通公网全员自动热更新推送、手机端原生全屏布局优化与全链路流畅度提速",
-  "publishedAt": "2026-12-29T13:26:53.221Z",
-  "minShellVersion": "1.0.0"
+  "version": "2.9.0",
+  "bundleUrl": "./bundle-2.9.0.zip",
+  "sha256": "bdf04aaf36a94c96cfd329d38a98e5b9af3ff45066241b9dcb0c9782f5f70df9",
+  "notes": "诸神矩阵 v2.9.0：修复全部 9 项双端 Bug（手机直连电脑画布模型、Android 混合内容拦截、老数据白屏防御、APK 瘦身与版本号同步）、无限画布联动圣诞节风格、手机扫码直连与已登录账号自动置顶排序",
+  "publishedAt": "2026-12-29T13:40:28.194Z",
+  "minShellVersion": "1.0.0",
+  "forceUpdate": true
 }
