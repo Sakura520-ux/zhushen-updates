@@ -1,9 +1,9 @@
 {
-  "version": "2.9.2",
-  "bundleUrl": "./bundle-2.9.2.zip",
-  "sha256": "fc1ef1f84acc227b6a4957d9c9365d52d0d7f676cf9910e76380aeae15304ebf",
-  "notes": "诸神矩阵 v2.9.2：全量修复双端 22 项登录/热更/同步/布局 Bug（手机热更防 10 秒回滚、修复手机导航文字隐形、3×2 零滑动极简手机布局、修复 Google/GitHub/Grok 登录隔离、跨端同步防旧数据覆盖与 CSV 中文乱码）",
-  "publishedAt": "2026-12-29T14:28:19.347Z",
+  "version": "2.9.3",
+  "bundleUrl": "./bundle-2.9.3.zip",
+  "sha256": "2115ff938c1118db65d858606ee69b5f7c77a5f8eae50beedb467c5b5b562d3b",
+  "notes": "诸神矩阵 v2.9.3：内置国内直连零缓存 6 通道并发热更新集群（无需代理 1-2 秒直达），含手机端零滑动极简布局与 22 项双端登录/同步/热更新 Bug 修复",
+  "publishedAt": "2026-12-29T14:39:27.905Z",
   "minShellVersion": "1.0.0",
   "forceUpdate": true
 }
