@@ -1,9 +1,9 @@
 {
-  "version": "2.9.7",
-  "bundleUrl": "./bundle-2.9.7.zip",
-  "sha256": "6d0ba2053b7d0bd8c6d5025042b860dcbd54e2f666f4e7d88c992109247cc7b6",
-  "notes": "诸神矩阵 v2.9.7：素材库全面重做为软件内置原生图库（7,162+ 原创角色卡/姿势/服装/人像 100% 在软件内浏览、筛选、高清预览、三合一配卡与一键发给 AI，绝不再打开外部浏览器、彻底去除原站侧栏与 GitHub）",
-  "publishedAt": "2026-12-29T18:21:30.035Z",
+  "version": "2.9.8",
+  "bundleUrl": "./bundle-2.9.8.zip",
+  "sha256": "6f9b286adb0dfaad54c4613e27444150d10ff2d258df3a9e58c7750b8c2a7dc3",
+  "notes": "诸神矩阵 v2.9.8：修复 Android 摄像头无法打开（恢复 Capacitor 官方相机权限通道 + getUserMedia 三级机型降级 + 新增系统相机拍照识码 + 暗色反色二维码多尺度识别），纯原生内置 7,162+ 素材库",
+  "publishedAt": "2026-12-29T18:25:31.815Z",
   "minShellVersion": "1.0.0",
   "forceUpdate": true
 }
