@@ -1,9 +1,9 @@
 {
-  "version": "2.9.6",
-  "bundleUrl": "./bundle-2.9.6.zip",
-  "sha256": "99b2cf741951131f714f783aea0c6b127344ce771e7d90ca4017be1a1a2998fa",
-  "notes": "诸神矩阵 v2.9.6：Android 内置全屏原生 WebView（全平台/图库 100% 留在软件内绝不跳外部浏览器），重做全新手机原生专属工作台（首页扫码直连卡+3×2大宫格），彻底根治手机画布白屏、助手溢出、Skill标题挤压与401报错",
-  "publishedAt": "2026-12-29T18:05:49.504Z",
+  "version": "2.9.7",
+  "bundleUrl": "./bundle-2.9.7.zip",
+  "sha256": "6d0ba2053b7d0bd8c6d5025042b860dcbd54e2f666f4e7d88c992109247cc7b6",
+  "notes": "诸神矩阵 v2.9.7：素材库全面重做为软件内置原生图库（7,162+ 原创角色卡/姿势/服装/人像 100% 在软件内浏览、筛选、高清预览、三合一配卡与一键发给 AI，绝不再打开外部浏览器、彻底去除原站侧栏与 GitHub）",
+  "publishedAt": "2026-12-29T18:21:30.035Z",
   "minShellVersion": "1.0.0",
   "forceUpdate": true
 }
