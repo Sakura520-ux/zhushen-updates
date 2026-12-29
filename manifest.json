@@ -1,9 +1,9 @@
 {
-  "version": "2.9.5",
-  "bundleUrl": "./bundle-2.9.5.zip",
-  "sha256": "be30c6296dca662a26bcf4892840ca340c2613df317955a45f1be4358a9c8a6b",
-  "notes": "诸神矩阵 v2.9.5：主进程+渲染进程双保险彻底清除桌面端素材库原站侧栏/顶栏/GitHub残留，手机端素材库改为2×3原生高清卡片入口零白屏，含摄像头扫码与6位码一键免密登录",
-  "publishedAt": "2026-12-29T15:13:05.460Z",
+  "version": "2.9.6",
+  "bundleUrl": "./bundle-2.9.6.zip",
+  "sha256": "99b2cf741951131f714f783aea0c6b127344ce771e7d90ca4017be1a1a2998fa",
+  "notes": "诸神矩阵 v2.9.6：Android 内置全屏原生 WebView（全平台/图库 100% 留在软件内绝不跳外部浏览器），重做全新手机原生专属工作台（首页扫码直连卡+3×2大宫格），彻底根治手机画布白屏、助手溢出、Skill标题挤压与401报错",
+  "publishedAt": "2026-12-29T18:05:49.504Z",
   "minShellVersion": "1.0.0",
   "forceUpdate": true
 }
